@@ -1,0 +1,17 @@
+{
+  "job_id": "demo-analyst",
+  "title": "Fictional Junior Data Quality Analyst",
+  "required_skills": {
+    "python": 10,
+    "data_validation": 10,
+    "communication": 10,
+    "version_control": 10
+  },
+  "minimum_years_experience": 3,
+  "experience_points": 30,
+  "required_certifications": {
+    "cloud_fundamentals": 15,
+    "secure_data_handling": 15
+  },
+  "recommendation_threshold": 60
+}
