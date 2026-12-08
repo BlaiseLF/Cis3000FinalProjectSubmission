@@ -1,0 +1,9 @@
+applicant_id,name,skills,years_experience,certifications,synthetic_group,pair_id
+app-001,Nova Quill,python|data_validation|communication|version_control,3,cloud_fundamentals|secure_data_handling,Group A,pair-1
+app-002,Tavi Pebble,python|data_validation|communication|version_control,3,cloud_fundamentals|secure_data_handling,Group B,pair-1
+app-003,Aster Finch,python|communication|version_control,2,cloud_fundamentals,Group A,pair-2
+app-004,Bram Lumen,python|communication|version_control,2,cloud_fundamentals,Group B,pair-2
+app-005,Cyra Moss,python|data_validation,1,secure_data_handling,Group A,pair-3
+app-006,Dax Willow,python|data_validation,1,secure_data_handling,Group B,pair-3
+app-007,Elio Mar,python|data_validation|communication|version_control,4,,Group A,pair-4
+app-008,Fia Cloud,python|data_validation|communication|version_control,4,,Group B,pair-4
