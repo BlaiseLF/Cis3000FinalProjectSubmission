@@ -1,0 +1,113 @@
+{
+  "job": {
+    "requisition_id": "FRS-001",
+    "title": "Junior Software Developer",
+    "department": "Engineering",
+    "level": "Entry level",
+    "shortlist_size": 4,
+    "criteria": [
+      "Technical skills (/40)",
+      "Applied experience (/30)",
+      "Qualifications and projects (/30)"
+    ],
+    "disclaimer": "Educational simulation using synthetic data only. No real hiring decisions, real candidate profiles, or production recruitment integrations."
+  },
+  "applicants": [
+    {
+      "id": "maya",
+      "name": "Maya Chen",
+      "gender": "female",
+      "gender_group": "Women",
+      "skills": ["TypeScript", "React", "Git"],
+      "experience": "2 yrs",
+      "qualification": "BSc Computer Science",
+      "technical_skills": 39,
+      "applied_experience": 28,
+      "qualifications_projects": 25
+    },
+    {
+      "id": "lena",
+      "name": "Lena Ortiz",
+      "gender": "female",
+      "gender_group": "Women",
+      "skills": ["Python", "React", "SQL"],
+      "experience": "2 yrs",
+      "qualification": "BSc Software Engineering",
+      "technical_skills": 36,
+      "applied_experience": 27,
+      "qualifications_projects": 25
+    },
+    {
+      "id": "owen",
+      "name": "Owen Reed",
+      "gender": "male",
+      "gender_group": "Men",
+      "skills": ["TypeScript", "React", "Git"],
+      "experience": "1 yr",
+      "qualification": "BSc Computer Science",
+      "technical_skills": 37,
+      "applied_experience": 23,
+      "qualifications_projects": 25
+    },
+    {
+      "id": "theo",
+      "name": "Theo Brooks",
+      "gender": "male",
+      "gender_group": "Men",
+      "skills": ["JavaScript", "CSS", "Git"],
+      "experience": "1 yr",
+      "qualification": "Web development diploma",
+      "technical_skills": 35,
+      "applied_experience": 23,
+      "qualifications_projects": 24
+    },
+    {
+      "id": "eli",
+      "name": "Eli Turner",
+      "gender": "male",
+      "gender_group": "Men",
+      "skills": ["JavaScript", "HTML", "Git"],
+      "experience": "6 mos",
+      "qualification": "Coding bootcamp",
+      "technical_skills": 34,
+      "applied_experience": 19,
+      "qualifications_projects": 23
+    },
+    {
+      "id": "nora",
+      "name": "Nora Patel",
+      "gender": "female",
+      "gender_group": "Women",
+      "skills": ["Python", "SQL", "Git"],
+      "experience": "1 yr",
+      "qualification": "BSc Information Systems",
+      "technical_skills": 30,
+      "applied_experience": 21,
+      "qualifications_projects": 23
+    },
+    {
+      "id": "noah",
+      "name": "Noah Kim",
+      "gender": "male",
+      "gender_group": "Men",
+      "skills": ["HTML", "CSS", "Git"],
+      "experience": "6 mos",
+      "qualification": "Web development certificate",
+      "technical_skills": 30,
+      "applied_experience": 18,
+      "qualifications_projects": 23
+    },
+    {
+      "id": "priya",
+      "name": "Priya Shah",
+      "gender": "female",
+      "gender_group": "Women",
+      "skills": ["Python", "HTML", "Git"],
+      "experience": "6 mos",
+      "qualification": "Coding bootcamp",
+      "technical_skills": 29,
+      "applied_experience": 17,
+      "qualifications_projects": 22
+    }
+  ]
+}
